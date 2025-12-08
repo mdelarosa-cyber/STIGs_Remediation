@@ -51,7 +51,7 @@ This repository now contains **10 completed STIG remediations** w
 
 All scripts are executed with the same workflow:
 
-```powershell
+
 PS C:\> .\ScriptName.ps1
 
 Must be run from an elevated PowerShell session
@@ -71,7 +71,7 @@ Example syntax
 
 ---
 
-##📄 Official DISA STIG Reference
+## 📄 Official DISA STIG Reference
 
 All remediations were based on DISA STIG documentation:
 
@@ -83,7 +83,9 @@ You may link directly to the Windows 11 STIG PDF here:
 
 🔗 https://dl.dod.cyber.mil/wp-content/uploads/stigs/zip/U_MS_Windows_11_V1R4_STIG.zip
 
-🎯 Learning Objectives & Skills Demonstrated
+---
+
+## 🎯 Learning Objectives & Skills Demonstrated
 
 Through this project, I gained hands-on experience in:
 
@@ -103,9 +105,11 @@ Security baselining and policy enforcement
 
 This project mirrors real SOC, ISSO, and vulnerability analyst responsibilities.
 
-🚀 Future Enhancements
+---
 
-Planned improvements:
+## 🚀 Future Enhancements
+
+### Planned improvements:
 
 Add automated compliance checker
 
@@ -117,7 +121,9 @@ Include logging, backup, and rollback capabilities
 
 Create Azure Automation runbooks for enterprise deployment
 
-👤 Author
+---
+
+## 👤 Author
 
 Marcos De La Rosa
 Cybersecurity Analyst | SOC | Azure | Vulnerability Management
