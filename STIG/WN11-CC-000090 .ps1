@@ -29,7 +29,7 @@ are detected, helping to revert unauthorized local changes.
     Version         : 1.0
     CVEs            : N/A
     Plugin IDs      : N/A
-    STIG-ID         : ?????
+    STIG-ID         : WN11-CC-000090
 
 .TESTED ON
     Date(s) Tested  : 
