@@ -1,6 +1,5 @@
 <#
 .SYNOPSIS
-.SYNOPSIS
 Remediates the BitLocker STIG requirement for minimum startup PIN length by
 ensuring the "MinimumPIN" registry value is configured to 6 or greater.
 
