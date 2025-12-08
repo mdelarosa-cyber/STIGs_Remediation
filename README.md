@@ -129,5 +129,5 @@ Marcos De La Rosa
 Cybersecurity Analyst | SOC | Azure | Vulnerability Management
 GitHub: https://github.com/mdelarosa-cyber
 
-Portfolio: (Add link when ready)
+Portfolio: https://github.com/mdelarosa-cyber/mdelarosa-cyber?tab=readme-ov-file
 
