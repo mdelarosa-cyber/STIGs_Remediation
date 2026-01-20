@@ -24,7 +24,7 @@ This project demonstrates real-world skills in:
 6. Scripts were executed with administrative privileges on the VM.  
 7. A Tenable rescan validated successful remediation.  
 
-This repository now contains **10 completed STIG remediations** w
+This repository now contains **10 completed STIG remediations** 
 
 ---
 
